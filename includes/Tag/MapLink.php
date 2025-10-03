@@ -75,7 +75,7 @@ class MapLink extends TagHandler {
 			$attrs['data-mapversion'] = $this->mapVersion;
 		}
 		// RS attributes
-		if ( $this->plainTiles !== null) {
+		if ( $this->plainTiles !== null ) {
 			$attrs['data-plaintiles'] = $this->plainTiles;
 		}
 

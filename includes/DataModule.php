@@ -8,9 +8,9 @@
 
 namespace Kartographer;
 
-use MediaWiki\ResourceLoader\ResourceLoader;
 use MediaWiki\ResourceLoader\Context as ResourceLoaderContext;
 use MediaWiki\ResourceLoader\Module as ResourceLoaderModule;
+use MediaWiki\ResourceLoader\ResourceLoader;
 
 class DataModule extends ResourceLoaderModule {
 

@@ -16,8 +16,6 @@ use Kartographer\Tag\TagHandler;
 use MediaWiki\Hook\ParserAfterParseHook;
 use MediaWiki\Hook\ParserFirstCallInitHook;
 use MediaWiki\Hook\ParserTestGlobalsHook;
-use MediaWiki\MediaWikiServices;
-use MediaWiki\Storage\Hook\PageSaveCompleteHook;
 use Parser;
 use StripState;
 

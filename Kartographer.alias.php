@@ -15,15 +15,15 @@ $specialPageAliases['en'] = [
 
 /** Portuguese (Português) */
 $specialPageAliases['pt'] = [
-    'Map' => [ 'Mapa' ],
+	'Map' => [ 'Mapa' ],
 ];
 $specialPageAliases['pt-br'] = [
-    'Map' => [ 'Mapa' ],
+	'Map' => [ 'Mapa' ],
 ];
 
 /** German (Deutsch) */
 $specialPageAliases['de'] = [
-    'Map' => [ 'Karte' ],
+	'Map' => [ 'Karte' ],
 ];
 
 /** Serbian (Cyrillic script) (српски (ћирилица)‎) */

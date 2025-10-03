@@ -5,7 +5,6 @@ namespace Kartographer;
 use FormatJson;
 use JsonSchema\Validator;
 use LogicException;
-use MediaWiki\MediaWikiServices;
 use Parser;
 use Status;
 use stdClass;

@@ -6,7 +6,6 @@ use FormatJson;
 use Html;
 use Kartographer\RsStaticMap;
 
-
 /**
  * The <mapframe> tag inserts a map into wiki page
  */
@@ -132,12 +131,12 @@ class MapFrame extends TagHandler {
 		}
 
 		// RS attributes
-		if ( $this->mapVersion !== null) {
+		if ( $this->mapVersion !== null ) {
 			$attrs['data-mapversion'] = $this->mapVersion;
 		}
 
 		// RS attributes
-		if ( $this->plainTiles !== null) {
+		if ( $this->plainTiles !== null ) {
 			$attrs['data-plaintiles'] = $this->plainTiles;
 		}
 
@@ -158,18 +157,18 @@ class MapFrame extends TagHandler {
 
 		// Get the static initial background
 		$rsmap = new RsStaticMap();
-		$bgProps = $rsmap->getMap( (string)$staticMapID, $staticZoom, $staticPlane, [$staticLon, $staticLat], [$staticWidth, (int)$this->height] );
+		$bgProps = $rsmap->getMap( (string)$staticMapID, $staticZoom, $staticPlane, [ $staticLon, $staticLat ], [ $staticWidth, (int)$this->height ] );
 		$bgStyle = [];
-		foreach ($bgProps as $key => $val) {
-			if ( !empty($val) ) {
+		foreach ( $bgProps as $key => $val ) {
+			if ( !empty( $val ) ) {
 				$bgStyle[] = $key . ': ' . $val . ';';
 			}
 		}
 
-		$attrs['style'] .= implode(' ', $bgStyle);
+		$attrs['style'] .= implode( ' ', $bgStyle );
 
 		if ( !$framed ) {
-			wfDebugLog("grs", "frame");
+			wfDebugLog( 'grs', 'frame' );
 			$attrs['class'] .= ' ' . $containerClass . ' ' . self::ALIGN_CLASSES[$this->align];
 			return Html::rawElement( 'a', $attrs );
 		}

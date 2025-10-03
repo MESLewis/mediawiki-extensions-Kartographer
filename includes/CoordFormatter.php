@@ -82,7 +82,7 @@ class CoordFormatter {
 	 */
 	private static function formatOneCoordDecimal( $coord, $latLon, Language $language ) {
 		$integ = floor( $coord );
-		$decim = round( ($coord - $integ) * 100 );
+		$decim = round( ( $coord - $integ ) * 100 );
 		$text = wfMessage( 'kartographer-coord-decimal' )
 			->params( $integ, $decim )
 			->inLanguage( $language )
