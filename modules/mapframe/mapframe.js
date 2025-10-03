@@ -157,7 +157,8 @@ mw.hook( 'wikipage.content' ).add( function ( $content ) {
 	// If initialized too early leaflet uses incorrect dimensions. phab:T151524
 	// https://github.com/Leaflet/Leaflet/issues/4200
 	rAF( function () {
-		$content.find( '.mw-kartographer-map[data-mw="interface"]' ).each( function () {
+		//TODO MUDSCAPE - Need to ensure the map is initialized when it gets shown
+		$content.find( '.mw-kartographer-map[data-mw="interface"]' ).filter( ':visible' ).each( function () {
 			var data,
 				container = this,
 				$container = $( this );
